@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS INDIAN ACADEMY | Best Coaching for Competitive Exams</title>
+    <!-- Stylesheets -->
+	<link rel="stylesheet" href="./Css/global.css">
+	<link rel="stylesheet" href="./Css/navbar.css">
+	<link rel="stylesheet" href="./Css/home.css">
+	<link rel="stylesheet" href="./Css/footer.css">
+	<link rel="stylesheet" href="./Css/animations.css">
+	<link rel="stylesheet" href="./Css/responsive.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=100&h=100&q=80" alt="Apex Academy Logo" class="logo-img">
+                <span class="logo-text">JS INDIAN <span>Academy</span></span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+				<li><a href="index.html" class="active">Home</a></li>
+				<li><a href="./Html/about.html">About Us</a></li>
+				<li><a href="./Html/courses.html">Courses</a></li>
+				<li><a href="./Html/results.html">Results</a></li>
+				<li><a href="./Html/contact.html">Contact Us</a></li>
+				<li><a href="./Html/contact.html" class="btn btn-primary nav-cta">Join Batch</a></li>
+			</ul>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider-container">
+        <div class="slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <span class="badge fade-in">Admissions Open 2026-27</span>
+                    <h1 class="slide-title slide-up">Shape Your Future with Expert Mentors</h1>
+                    <p class="slide-desc slide-up-delay">Comprehensive classroom programs designed to help you crack competitive exams with confidence.</p>
+                    <div class="slide-actions slide-up-delay-2">
+                        <a href="./Html/courses.html" class="btn btn-primary">Explore Courses</a>
+                        <a href="./Html/contact.html" class="btn btn-secondary">Request Call back</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.85)), url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <span class="badge">Unmatched Track Record</span>
+                    <h1 class="slide-title">Unlocking True Student Potential</h1>
+                    <p class="slide-desc">Top ranks year after year in engineering, medical, and national-level foundation exams.</p>
+                    <div class="slide-actions">
+                        <a href="results.html" class="btn btn-primary">View Our Toppers</a>
+                        <a href="about.html" class="btn btn-secondary">Our Methodology</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevSlide" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="nextSlide" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Key Statistics Counter Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Students Mentored</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Success Rate (%)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <div class="stat-number" data-target="45">0</div>
+                    <div class="stat-label">Expert Faculty</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-number" data-target="120">0</div>
+                    <div class="stat-label">Top 100 Ranks</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section class="features-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Why Choose Us</span>
+                <h2 class="section-title">A Dynamic Ecosystem for Academic Excellence</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-book-reader"></i></div>
+                    <h3>Curated Study Material</h3>
+                    <p>Exhaustive study materials developed by expert academicians, aligned with current syllabus formats.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Computer-Based Tests</h3>
+                    <p>Regular mock tests simulated on platforms that mirror final exam patterns to reduce test anxiety.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-comments"></i></div>
+                    <h3>One-on-One Doubts</h3>
+                    <p>Dedicated daily dynamic doubt clinics where students address conceptual gaps individually with educators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Bar -->
+    <section class="cta-banner">
+        <div class="cta-container">
+            <h2>Ready to Begin Your Academic Success Journey?</h2>
+            <p>Schedule a 1-on-1 career counselling session with our academic director absolutely free of cost.</p>
+            <a href="contact.html" class="btn btn-accent">Schedule Counselling <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">JS INDIAN <span>Academy</span></span>
+                </a>
+                <p>Nurturing young minds to guide their steps toward landmark academic goals and bright career pathways.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="./Html/about.html">About Us</a></li>
+                    <li><a href="./Html/courses.html">Our Courses</a></li>
+                    <li><a href="./Html/results.html">Past Results</a></li>
+                    <li><a href="./Html/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Reach Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 102 Academic Block, Knowledge Park III, New Delhi, India</li>
+                    <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> contact@apexacademy.edu</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 JS INDIAN Academy Coaching Institute. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./Js/script.js"></script>
+<script src="./Js/slider.js"></script>
+<script src="./Js/counter.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* Tablet & Medium Screen adjustments */
+@media screen and (max-width: 992px) {
+    .two-col-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .grid-3-col {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    
+    .footer-brand {
+        grid-column: span 2;
+    }
+
+    .topper-card.highlight {
+        transform: none;
+    }
+}
+
+/* Mobile & Touch Layout structures */
+@media screen and (max-width: 768px) {
+    .navbar {
+        height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background-color: var(--primary-color);
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        transition: left 0.4s ease-in-out;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-links .nav-cta {
+        width: 80%;
+    }
+
+    /* Transform Burger to X when active */
+    .menu-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .menu-toggle.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .hero-slider-container {
+        height: calc(85vh - 70px);
+    }
+
+    .slide-title {
+        font-size: 2.2rem;
+    }
+
+    .slide-desc {
+        font-size: 1rem;
+    }
+
+    .slide-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .slider-btn.prev { left: 10px; }
+    .slider-btn.next { right: 10px; }
+
+    .grid-3-col, 
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: span 1;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+}
